@@ -98,6 +98,7 @@ export default function Home() {
           <div>
             <p>
               {profile.education} <span className="muted">{profile.educationPeriod}</span>
+              {profile.education1} <span className="muted">{profile.educationPeriod1}</span>
             </p>
           </div>
         </section>

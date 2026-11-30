@@ -11,6 +11,9 @@ export const profile = {
   education:
     "B.Tech in Artificial Intelligence & Data Science, Zeal College of Engineering and Research, Pune.",
   educationPeriod: "Expected 2028",
+    education1:
+    "Diploma in Computer Hardware and Maintenance, Rajarambapu Institute of Technology, Urun-Ishwarpur.",
+  educationPeriod1: "Expected 2028",
 };
 
 // `color` is the accent: it colors the name and fills the row on hover.
@@ -33,12 +36,12 @@ export const projects = [
     href: "https://github.com/PamX017/zero_leak_openenv",
   },
   {
-    badge: "A",
-    name: "AcademicInfo",
-    desc: "Syllabus and notes hub for diploma students",
-    tag: "Android app",
-    color: "#ff6b6b",
-    href: "https://github.com/PamX017/academicinfo",
+    badge: "N",
+    name: "name-staff",
+    desc: "Your name, turned into a melody",
+    tag: "Web app",
+    color: "#FF5CAA",
+    href: "https://name-staff.vercel.app/",
   },
 ];
 
@@ -46,7 +49,7 @@ export const experience = [
   {
     badge: "C",
     name: "Cubeage Technologies",
-    desc: "Deadline risk predictor for the Flow Pilot project",
+    desc: "Text-to-image generator with fallback models and prompt checks",
     period: "Jul – Sep 2026",
     role: "AI/ML Intern",
     color: "#ff8a3d",
