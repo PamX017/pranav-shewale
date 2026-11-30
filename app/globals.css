@@ -85,6 +85,9 @@ p { margin: 0; }
 .role { color: var(--muted); }
 .muted { color: var(--muted); }
 
+/* education: one entry per line */
+.edu { display: flex; flex-direction: column; gap: 14px; }
+
 /* highlighted inline links */
 .hl {
   --c: #ffc61a;
