@@ -95,9 +95,11 @@ export default function Home() {
 
         <section className="block">
           <div className="label">Education</div>
-          <div>
+          <div className="edu">
             <p>
               {profile.education} <span className="muted">{profile.educationPeriod}</span>
+            </p>
+            <p>
               {profile.education1} <span className="muted">{profile.educationPeriod1}</span>
             </p>
           </div>
