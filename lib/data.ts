@@ -13,7 +13,7 @@ export const profile = {
   educationPeriod: "Expected 2028",
     education1:
     "Diploma in Computer Hardware and Maintenance, Rajarambapu Institute of Technology, Urun-Ishwarpur.",
-  educationPeriod1: "Expected 2028",
+  educationPeriod1: "May 2025",
 };
 
 // `color` is the accent: it colors the name and fills the row on hover.
